@@ -1,5 +1,5 @@
 # collectstatic regenerates this on every deploy from portfolio/static/
-/staticfiles/
+#/staticfiles/  # committed: Vercel has no collectstatic step; whitenoise serves from lambda
 
 __pycache__/
 *.py[cod]
